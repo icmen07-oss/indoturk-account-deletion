@@ -1,2 +1,2 @@
-# indoturk-account-deletion
-IndoTurk account deletion request page
+# Unoria account deletion
+Unoria account deletion request page
